@@ -1,5 +1,4 @@
-<!DOCTYPE html>
-<html lang="id"><head>
+<!DOCTYPE html><html lang="id"><head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="MAGPIE Indonesia — The Curated Treasure Trove for Unique Souls. Temukan handmade treasures dan karya kreator lokal." name="description"/>
@@ -15,7 +14,7 @@ header{position:sticky;top:0;z-index:30;background:rgba(255,249,245,.94);backdro
 .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:18px}
 .brand{display:flex;align-items:center;gap:10px;font:700 22px 'Fredoka',cursive;color:var(--deep);letter-spacing:.02em}
 .logo{width:43px;height:43px;display:grid;place-items:center;background:var(--pink2);border:2px solid white;border-radius:15px 50% 50% 50%;box-shadow:0 3px 0 #e9a6c1;font-size:25px;transform:rotate(-8deg)}
-nav{display:flex;align-items:center;gap:22px;font-size:13px;font-weight:700;color:#866879}nav a:hover{color:var(--hot)}nav a.home-nav{color:var(--deep);font-weight:800;letter-spacing:.04em}nav a.home-nav:hover{color:var(--hot)}
+nav{display:flex;align-items:center;gap:22px;font-size:13px;font-weight:700;color:#866879}nav a:hover{color:var(--hot)}
 .btn{display:inline-flex;justify-content:center;align-items:center;gap:7px;padding:11px 19px;border:2px solid var(--deep);border-radius:24px 24px 8px 24px;background:var(--pink);color:#713d59;font:700 14px 'Baloo 2',cursive;box-shadow:0 4px 0 #d987aa;transition:.18s;cursor:pointer}
 .btn:hover{transform:translateY(2px);box-shadow:0 2px 0 #d987aa}.btn.alt{background:var(--mint);border-color:#709b84;box-shadow:0 4px 0 #a7cdb8;color:#456b57}
 .menu{display:none;background:none;border:0;font-size:27px;color:var(--deep)}
@@ -471,25 +470,100 @@ section{scroll-margin-top:100px}
 @media(max-width:900px){.nav-actions{gap:7px}.nav-actions .btn{padding:9px 11px!important;font-size:9px}}
 @media(max-width:640px){.nav-actions{gap:5px;margin-left:auto;margin-right:7px}.nav-actions .btn{padding:8px 9px!important;font-size:8px;letter-spacing:.02em}}
 </style>
-</head><body><div class="topbar">✦ MAGPIE INDONESIA · COLOR YOUR WORLD · DISCOVER CREATIVE TREASURES ✦</div><header><div class="wrap nav">
-<a class="brand" href="index.html"><span class="logo">🐦</span> MAGPIE Indonesia</a>
-<button aria-label="Buka navigasi" class="menu" id="menu">☰</button>
-<nav id="navLinks">
-<a class="home-nav" href="index.html" aria-label="Halaman Home">HOME</a><a href="shop.html">Shop</a><a href="our-story.html">Our Story</a>
-<a href="gallery.html">Gallery</a><a href="nest.html">The MAGPIE's Nest</a><a href="contact.html">Contact</a>
-</nav>
-<div class="nav-actions"><a class="btn reservation-nav" href="reservation.html">RESERVATION ↗</a><a class="btn" href="shop.html">Explore MAGPIE ↗</a></div>
-</div></header><main><section class="contact" id="contact"><div class="wrap contact-grid">
+</head><style>
+.nav-actions{display:flex;align-items:center;gap:8px}.nav-actions .reservation-nav{border-radius:999px!important;background:linear-gradient(120deg,#f20b83,#ff8ac8)!important;color:#fff!important;border:2px solid #fff!important;box-shadow:0 4px 0 #bd176f!important}.nav-actions .reservation-nav:hover{color:#fff!important}
+.wa{border-radius:999px!important;background:linear-gradient(100deg,#a9e925,#00bce8)!important;color:#064d5d!important;border:2px solid #087e3d!important;box-shadow:0 4px 0 #087e3d!important}
+.shop-product-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.review-mini{margin:8px 0 2px;padding:7px 8px;background:#f4fbff;border:1px dashed #a5e8ef;border-radius:8px;color:#315f6d}.review-mini .review-stars{color:#f3a400;letter-spacing:1px;font-size:11px}.review-mini b{font-size:10px;color:#087e3d}.review-mini p{min-height:0!important;margin:3px 0;font-size:10px!important}.review-mini small{font-size:8px;color:#77909a}.best-label{position:absolute;left:7px;top:7px;padding:5px 8px;border-radius:999px;background:#f20b83;color:white;font:800 9px 'DM Sans',sans-serif;letter-spacing:.07em}
+.center-action{text-align:center;margin-top:28px}.nest-cover{margin:-8px -8px 16px;overflow:hidden;border-radius:12px}.nest-cover img{width:100%;height:210px;object-fit:cover;display:block}.gallery-category{margin:40px 0}.gallery-category .gallery-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+.nest-sidebar-grid{display:grid;grid-template-columns:.7fr 1.3fr;gap:24px;align-items:start}.nest-side-label{position:sticky;top:110px;padding:25px;background:linear-gradient(135deg,#d7ff36,#00bce8);border-radius:4px 22px 4px 22px;color:#07566b}.nest-side-label strong{font:800 21px 'Fredoka',sans-serif}.nest-side-list{display:grid;gap:10px}.nest-side-item{display:flex;gap:13px;align-items:center;padding:10px;background:white;border:1px solid #a5e8ef;border-radius:12px;box-shadow:0 3px 0 #d9f3f7}.nest-side-item img{width:82px;height:72px;object-fit:cover;border-radius:8px}.nest-side-item span{display:grid;gap:3px}.nest-side-item small{color:#ed1686;font-weight:800;font-size:9px}.nest-side-item b{font:600 14px 'Fredoka',sans-serif;color:#087e3d}
+.contact .btn{border-radius:999px!important}
+@media(max-width:900px){.shop-product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.gallery-category .gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.nest-sidebar-grid{grid-template-columns:1fr}.nest-side-label{position:static}.nav-actions{margin-left:auto}.nav-actions .btn{display:inline-flex!important}.shop-product-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* ===== MAGPIE POLISHED GLASS / EDITORIAL REFRESH ===== */
+:root{--glass-line:rgba(0,174,210,.42);--glass-shadow:0 4px 0 rgba(0,174,210,.16),0 8px 18px rgba(0,145,180,.10),inset 0 1px 0 #fff}
+/* unified pill controls */
+.btn,.shop-order,.shop-buy-now,.order,.cta-card-link,.contact-card .how-to-get-here,.nest-reading summary,.nav-actions .btn{
+ border-radius:999px!important;border:1px solid rgba(0,133,170,.5)!important;
+ background:linear-gradient(120deg,#fff 0%,#e2faff 45%,#f2ffdc 100%)!important;color:#075b70!important;
+ box-shadow:var(--glass-shadow)!important;font-weight:900!important;letter-spacing:.025em;
+ transition:transform .2s ease,box-shadow .2s ease,filter .2s ease;
+}
+.btn:hover,.shop-order:hover,.shop-buy-now:hover,.order:hover,.cta-card-link:hover,.contact-card .how-to-get-here:hover,.nav-actions .btn:hover{
+ transform:translateY(-2px);filter:saturate(1.12);box-shadow:0 6px 0 #79c900,0 12px 22px rgba(0,153,190,.17),inset 0 1px 0 #fff!important;
+}
+/* headline and feature panels use the same glossy language as header nav */
+.hero-kicker,.pill,.service,.gallery-card,.shop-product,.product,.about-art,.contact-card,.form,.nest-article,.nest-side-item,.nest-side-label,.shop-search,.shop-category-head,.nest-intro{
+ border:1px solid var(--glass-line)!important;border-radius:22px!important;
+ background:linear-gradient(145deg,rgba(255,255,255,.98),rgba(228,250,255,.96) 48%,rgba(244,255,226,.97))!important;
+ box-shadow:0 4px 0 rgba(0,174,210,.14),0 8px 18px rgba(0,145,180,.08),inset 0 1px 0 #fff!important;
+}
+.hero-kicker{display:inline-block;padding:9px 19px!important}
+.section-head h2,.about-copy h2,.contact-copy h2{ text-shadow:0 1px 0 #fff }
+/* Nest becomes a compact editorial layout, not a product/gallery tile grid */
+.nest-grid{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:16px!important;max-width:1120px!important}
+.nest-article{display:grid!important;grid-template-columns:142px minmax(0,1fr);grid-template-rows:auto auto auto 1fr;column-gap:17px;align-items:start;padding:15px!important;min-height:0!important;overflow:hidden}
+.nest-cover{grid-column:1;grid-row:1 / span 4;width:142px;height:170px;margin:0!important;overflow:hidden;border-radius:16px!important;border:1px solid rgba(0,174,210,.38);background:linear-gradient(145deg,#fff,#e7faff)}
+.nest-cover img{width:100%;height:100%;display:block;object-fit:cover;object-position:center;border-radius:15px!important}
+.nest-article-top{grid-column:2;margin:0 0 5px!important;gap:8px}
+.nest-number{width:28px!important;height:28px!important;font-size:12px!important}
+.nest-category{font-size:9px!important}
+.nest-article h3{grid-column:2;font-size:clamp(16px,1.45vw,19px)!important;line-height:1.25!important;margin:0 0 6px!important}
+.nest-keywords{grid-column:2;font-size:10px!important;line-height:1.5!important;margin:0 0 8px!important}
+.nest-reading{grid-column:2;padding-top:7px!important}
+.nest-reading summary{display:inline-flex!important;width:auto!important;min-height:32px!important;padding:5px 12px!important;font-size:11px!important}
+.nest-reading summary span{width:22px!important;height:22px!important;margin-left:8px}
+.nest-body-text{font-size:13px!important;line-height:1.75!important}
+/* sidebar: panel and article links have distinct coordinated colors */
+.nest-sidebar-grid{display:grid;grid-template-columns:minmax(210px,.72fr) minmax(0,1.8fr);gap:16px;align-items:stretch}
+.nest-side-label{padding:20px!important;background:linear-gradient(145deg,#fff0f8,#ffe0ef 55%,#f6eaff)!important;border-color:rgba(224,35,135,.38)!important;box-shadow:0 4px 0 rgba(220,30,130,.15),0 8px 18px rgba(170,30,110,.08),inset 0 1px 0 #fff!important}
+.nest-side-label strong{display:block;color:#a70d62;font:800 16px 'DM Sans',sans-serif;letter-spacing:.04em}
+.nest-side-label p{color:#794b6a;font-size:12px;line-height:1.65}
+.nest-side-label .btn{background:linear-gradient(120deg,#ffd5eb,#ff9fcf)!important;color:#7c1550!important;border-color:#e65aa2!important;box-shadow:0 4px 0 #d94b98,0 8px 15px rgba(200,40,130,.12)!important}
+.nest-side-list{display:grid;gap:9px}
+.nest-side-item{display:flex!important;align-items:center;gap:12px;padding:8px!important;background:linear-gradient(145deg,#f0fdff,#ddf7ff 55%,#f0ffdc)!important;color:#075b70!important}
+.nest-side-item img{width:64px!important;height:56px!important;flex:0 0 64px;object-fit:cover;border-radius:12px!important;border:1px solid rgba(0,174,210,.3)}
+.nest-side-item span{font-weight:800;font-size:12px;line-height:1.4}
+/* card images use editorial framing, not identical square product crops */
+.gallery-card{padding:8px!important;transform:none!important}
+.gallery-card img{height:178px!important;aspect-ratio:16/10;object-fit:cover;border-radius:16px!important}
+.gallery-card h3{font-size:15px!important}
+.about-art{padding:9px!important;transform:none!important}
+.about-art img{border-radius:17px!important;object-fit:cover}
+.gallery-category .gallery-card img{height:190px!important;object-position:center}
+/* product and best-seller surfaces */
+.shop-product,.product{padding:9px!important;overflow:hidden}
+.shop-product-image{height:155px!important;border-radius:17px!important;border:1px solid rgba(0,174,210,.28)}
+.shop-product-image img{object-fit:contain!important;padding:5px;background:linear-gradient(145deg,#fff,#e9faff)!important}
+.product-image{border-radius:17px!important;padding:5px;background:linear-gradient(145deg,#fff,#e9faff)!important}
+.product img{object-fit:contain!important;padding:4px;background:transparent}
+.shop-spark,.mini-sticker{display:none!important}
+.review-mini{border-radius:13px;padding:8px;background:linear-gradient(145deg,#fff4fb,#f0fbff);border:1px solid rgba(224,35,135,.2)}
+/* search and story feature */
+.shop-search{padding:14px 18px!important;box-shadow:0 4px 0 rgba(0,174,210,.14),inset 0 1px 0 #fff!important}
+.shop-category-head{padding:14px 17px!important;background:linear-gradient(120deg,#e8fbff,#f4ffdf)!important}
+.pill{padding:16px!important}
+.service{padding:18px!important}
+/* logo mark: bird instead of sparkle */
+.brand .logo{display:grid;place-items:center;font-size:25px;line-height:1;background:radial-gradient(circle at 35% 30%,#fff 0 16%,#9be400 17% 35%,#00bce8 36% 62%,#fff 63%)!important}
+/* hide requested promo label and preview disclaimer */
+.topbar{font-size:10px!important;min-height:0;padding:7px 12px!important;letter-spacing:.08em!important}
+.review-mini small{display:none!important}
+@media(max-width:760px){.nest-grid{grid-template-columns:1fr!important}.nest-article{grid-template-columns:104px minmax(0,1fr);column-gap:12px;padding:12px!important}.nest-cover{width:104px;height:138px}.nest-article h3{font-size:16px!important}.nest-keywords{font-size:9px!important}.nest-sidebar-grid{grid-template-columns:1fr}.gallery-card img,.gallery-category .gallery-card img{height:150px!important}}
+@media(max-width:420px){.nest-article{grid-template-columns:88px minmax(0,1fr);column-gap:9px}.nest-cover{width:88px;height:122px}.nest-article h3{font-size:14px!important}.nest-reading summary{font-size:10px!important;padding:4px 9px!important}}
+/* ===== END POLISH ===== */
+
+</style><body><div class="topbar">UNIQUE FINDS · LOCAL CREATIVITY</div><header><div class="wrap nav"><a class="brand" href="index.html"><span class="logo" aria-hidden="true">🐦</span> MAGPIE INDONESIA</a><nav id="navLinks"><a href="index.html">HOME</a><a href="shop.html">SHOP</a><a href="our-story.html">OUR STORY</a><a href="gallery.html">GALLERY</a><a href="nest.html">THE MAGPIE’S NEST</a><a href="contact.html">CONTACT</a><a href="reservation.html">RESERVATION</a></nav><button class="menu" id="menu" aria-label="Buka menu">☰</button></div></header><main><section class="contact" id="contact"><div class="wrap contact-grid">
 <div class="contact-copy"><div class="eyebrow">✦ LET’S CONNECT ✦</div><h2>Let's Create Something Together!</h2><p>Mau bertanya tentang produk, bergabung sebagai merchant, atau mengajak MAGPIE berkolaborasi? Kirim pesan, ya. Kami tunggu!</p>
-<div class="contact-card"><b>♡ MAGPIE Indonesia</b><p>WhatsApp: <a href="https://wa.me/6285643377247" rel="noopener" target="_blank">+62 856-4337-7247</a></p><p>Email: <a href="mailto:hello@magpie.id">hello@magpie.id</a></p><p>Alamat: Jl. Ir. Soekarno No.69, Dusun I, Madegondo, Kec. Grogol, Kabupaten Sukoharjo, Jawa Tengah 57552
-<a class="how-to-get-here" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.%20Ir.%20Soekarno%20No.69%2C%20Dusun%20I%2C%20Madegondo%2C%20Kec.%20Grogol%2C%20Kabupaten%20Sukoharjo%2C%20Jawa%20Tengah%2057552" rel="noopener noreferrer" target="_blank">How To Get Here <span aria-hidden="true">→</span></a></p><p>Instagram: <a href="https://instagram.com/magpie.indonesia" rel="noopener" target="_blank">@magpie.indonesia</a></p><p>TikTok: <a href="https://tiktok.com/@magpie.official" rel="noopener" target="_blank">@magpie.official</a></p></div>
+<div class="contact-card"><b>♡ MAGPIE Indonesia</b><p>WhatsApp: <a href="https://wa.me/6285643377247" rel="noopener" target="_blank">+62 856-4337-7247</a></p><p>Email: <a href="mailto:queentaagracetien@gmail.com">queentaagracetien@gmail.com</a></p><p>Alamat: Jl. Ir. Soekarno No.69, Dusun I, Madegondo, Kec. Grogol, Kabupaten Sukoharjo, Jawa Tengah 57552
+<a class="how-to-get-here" href="https://www.google.com/maps/search/?api=1&amp;query=Jl.%20Ir.%20Soekarno%20No.69%2C%20Dusun%20I%2C%20Madegondo%2C%20Kec.%20Grogol%2C%20Kabupaten%20Sukoharjo%2C%20Jawa%20Tengah%2057552" rel="noopener noreferrer" target="_blank">How To Get Here <span aria-hidden="true">→</span></a></p><p>Instagram: <a href="https://instagram.com/magpie.idn" rel="noopener" target="_blank">@magpie.idn</a></p><p>X: <a href="https://x.com/MAGcertiPIEd" rel="noopener" target="_blank">@MAGcertiPIEd</a></p><p>Pinterest: <a href="https://pinterest.com/magpie_curated" rel="noopener" target="_blank">@magpie_curated</a></p></div>
 </div>
-<form class="form" id="contactForm"><h3>Send MAGPIE a Message</h3><label for="name">Nama Lengkap</label><input id="name" minlength="3" placeholder="Nama kamu..." required=""/><label for="email">Alamat Email</label><input id="email" placeholder="nama@email.com" required="" type="email"/><label for="message">Pesan</label><textarea id="message" minlength="8" placeholder="Hai MAGPIE! Aku mau tanya tentang..." required=""></textarea><button class="btn" type="submit">Send Message ↗</button><p class="note">Pesan akan dibuka di WhatsApp dengan teks yang sudah disiapkan. Pastikan nomor bisnis telah diperbarui.</p></form>
-</div></section></main><footer><strong>✦ MAGPIE INDONESIA ✦</strong><p>The Curated Treasure Trove for Unique Souls</p><p>© 2026 MAGPIE Indonesia · made with color, curiosity &amp; creativity</p></footer><a class="wa" href="https://wa.me/6285643377247?text=Halo%20MAGPIE%2C%20aku%20mau%20tanya%20dong%20%E2%99%A1" rel="noopener" target="_blank">✦ Chat with us</a><script>
+<form class="form" id="contactForm"><h3>Send MAGPIE a Message</h3><label for="name">Nama Lengkap</label><input id="name" minlength="3" placeholder="Nama kamu..." required=""/><label for="email">Alamat Email</label><input id="email" placeholder="nama@email.com" required="" type="email"/><label for="message">Pesan</label><textarea id="message" minlength="8" placeholder="Hai MAGPIE! Aku mau tanya tentang..." required=""></textarea><button class="btn" type="submit">Send Message ↗</button></form>
+</div></section></main><footer><strong>MAGPIE INDONESIA</strong><p>The Curated Treasure Trove for Unique Souls</p><p>© 2026 MAGPIE Indonesia · made with color, curiosity &amp; creativity</p></footer><a class="wa" href="https://wa.me/6285643377247?text=Halo%20MAGPIE%2C%20aku%20mau%20tanya%20dong" target="_blank" rel="noopener">CHAT WITH US ↗</a><script>const WHATSAPP_NUMBER="6285643377247";function waLink(message){return "https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message)}
+if(document.getElementById("shopModal")){
 const WHATSAPP_NUMBER="6285643377247"; // Ganti dengan nomor bisnis aktif, kode 62 tanpa tanda + atau 0 di depan.
 function waLink(message){return "https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message)}
 // SHOP: katalog lengkap + pilihan spesifikasi sebelum checkout.
-if (document.getElementById('shopModal')) {
 const shopModal=document.getElementById('shopModal');
 const shopModalTitle=document.getElementById('shopModalTitle');
 const shopModalDescription=document.getElementById('shopModalDescription');
@@ -574,9 +648,10 @@ shopSearch.addEventListener('input',()=>{
  });
  document.getElementById('shopResultCount').textContent=visible+' produk ditampilkan';
 });
+
+
 }
-
-
+if(document.getElementById("ctaModal")){
 const ctaContent = {
   marketplace: {
     icon:"🛍️", title:"Curated Marketplace",
@@ -611,7 +686,6 @@ const ctaContent = {
     actions:[["Tanyakan jadwal event","https://wa.me/6285643377247?text=Halo%20MAGPIE%2C%20saya%20ingin%20mengetahui%20jadwal%20O2O%20Pop-Up%20Market%20dan%20cara%20registrasi.",""],["Lihat kontak MAGPIE","contact.html","secondary"]]
   }
 };
-if (document.getElementById('ctaModal')) {
 const ctaModal = document.getElementById("ctaModal");
 const ctaDialog = ctaModal.querySelector(".cta-dialog");
 const ctaTitle = document.getElementById("ctaDialogTitle");
@@ -647,22 +721,8 @@ document.querySelectorAll("[data-cta]").forEach(button=>button.addEventListener(
 ctaModal.querySelectorAll("[data-close-cta]").forEach(el=>el.addEventListener("click",closeCta));
 document.addEventListener("keydown",e=>{if(!ctaModal.hidden&&e.key==="Escape")closeCta();});
 
+
 }
 
-const menuButton = document.getElementById("menu");
-const navLinks = document.getElementById("navLinks");
-if (menuButton && navLinks) {
-  menuButton.addEventListener("click",()=>navLinks.classList.toggle("open"));
-  navLinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>navLinks.classList.remove("open")));
-}
-const contactForm = document.getElementById("contactForm");
-if (contactForm) {
-  contactForm.addEventListener("submit",function(e){
-    e.preventDefault();
-    const n=document.getElementById("name").value.trim();
-    const em=document.getElementById("email").value.trim();
-    const m=document.getElementById("message").value.trim();
-    window.open(waLink("Halo MAGPIE! Namaku "+n+" ("+em+").\\n\\n"+m),"_blank","noopener");
-  });
-}
-</script></body></html>
+const menuBtn=document.getElementById("menu"),navLinks=document.getElementById("navLinks");if(menuBtn&&navLinks){menuBtn.addEventListener("click",()=>navLinks.classList.toggle("open"));navLinks.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>navLinks.classList.remove("open")));}
+const contactForm=document.getElementById("contactForm");if(contactForm){contactForm.addEventListener("submit",function(e){e.preventDefault();const n=document.getElementById("name").value.trim(),em=document.getElementById("email").value.trim(),m=document.getElementById("message").value.trim();window.open(waLink("Halo MAGPIE! Namaku "+n+" ("+em+").\\n\\n"+m),"_blank","noopener")});}</script></body></html>
